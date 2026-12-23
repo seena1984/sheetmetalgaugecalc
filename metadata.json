@@ -1,0 +1,6 @@
+{
+  "name": "SheetMetalGaugeCalc.com",
+  "description": "Precision sheet metal gauge calculator, weight estimator, thickness converter, and verified engineering reference charts for steel, stainless steel, galvanized steel, aluminium, copper, and brass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
